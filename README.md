@@ -1,6 +1,6 @@
 # Next-Day PM2.5 Forecasting and Mapping
 
-**CS771 – Introduction to Machine Learning | Autumn 2026 | IIT Kanpur**
+**CS771 – Introduction to Machine Learning | Odd Semester 2026-27 | IIT Kanpur**
 
 ## Overview
 
@@ -9,6 +9,18 @@ This project focuses on forecasting next-day PM2.5 (fine particulate matter) con
 The objective is to develop a reliable machine learning pipeline for 24-hour-ahead PM2.5 prediction, compare different forecasting approaches, and generate spatial pollution maps to analyse the predicted distribution of air pollution across the state.
 
 The project was completed as part of Mini-Project 1 of CS771 at the Indian Institute of Technology Kanpur.
+
+
+## Repository Structure
+
+- `mini-project-1.pdf` - Project task
+- `Part0_KanpurCleaning.ipynb` – Kanpur sensor data cleaning and analysis.
+- `CS771_project_part1_to_part5.ipynb` – Forecasting experiments, feature engineering, model evaluation and spatial mapping.
+- `forecast.py` – Final forecasting implementation.
+- `model.pkl` – Exported trained model.
+- `Report_Project1_771.pdf` – Detailed project report.
+- `bihar_stations.csv` – Bihar monitoring station coordinates.
+- `kanpur_hourly_clean.csv` – Cleaned Kanpur sensor dataset.
 
 ## Project Components
 
@@ -80,17 +92,6 @@ The final model outperformed both baselines on overall RMSE and MAE.
 | Map RMSE | 15.37 | **14.44** |
 | Pattern Correlation | 0.580 | **0.597** |
 
-
-## Repository Structure
-
-- `mini-project-1.pdf` - Project task
-- `Part0_KanpurCleaning.ipynb` – Kanpur sensor data cleaning and analysis.
-- `CS771_project_part1_to_part5.ipynb` – Forecasting experiments, feature engineering, model evaluation and spatial mapping.
-- `forecast.py` – Final forecasting implementation.
-- `model.pkl` – Exported trained model.
-- `Report_Project1_771.pdf` – Detailed project report.
-- `bihar_stations.csv` – Bihar monitoring station coordinates.
-- `kanpur_hourly_clean.csv` – Cleaned Kanpur sensor dataset.
 
 ## Team
 
